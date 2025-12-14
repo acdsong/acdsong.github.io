@@ -1,0 +1,140 @@
+/* System light/dark mode support */
+:root {
+    /* Light mode colors (default) */
+    --bg-color: #ffffff;
+    --text-color: #000000;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        /* Dark mode colors */
+        --bg-color: #000000;
+        --text-color: #ffffff;
+    }
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+}
+
+/* Page classes */
+.page-main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.page-about {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.page-faq {
+    
+}
+
+.page-blog {
+}
+
+.page-resume {
+}
+
+.page-contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* Main page */
+.title {
+    font-size: 3rem;
+    font-style: italic;
+    margin-bottom: 0.33em;
+}
+
+.main-image {
+    max-width: min(60%, 560px);
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+#current-time {
+    font-style: italic;
+}
+
+/* About page */
+#about-me {
+}
+
+/* FAQ page */
+.page-faq h3 {
+    margin-bottom: 0;
+}
+
+.question,
+.answer {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    line-height: 1.2;
+}
+
+/* Blog page */
+.blog-table {
+    max-width: 1200px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.blog-table tr {
+    outline: 1px solid #333;
+}
+
+.blog-table th,
+.blog-table td {
+    text-align: left;
+    padding: 0.5em;
+}
+
+.blog-filename {
+    width: 60%;
+}
+
+.blog-filesize {
+    width: 15%;
+}
+
+.blog-date {
+    width: 25%;
+}
+
+/* Contact page */
+.contact-label {
+    margin: 0.5em 0 0 0;
+    padding: 0;
+    border: 0;
+    line-height: 1.2;
+}
+
+.contact-link {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    line-height: 1.2;
+    font-style: italic;
+}

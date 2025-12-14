@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asher Song</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-main">
+    <main>
+        <h1 class="title">Asher Song</h1>
+        <img src="images/main.jpeg" alt="landing page image" class="main-image">
+        <p id="current-time"></p>
+        <div class="navigation">
+            <a href="about.html">about</a>
+            //
+            <a href="faq.html">faq</a>
+            //
+            <a href="blog.html">blog</a>
+            //
+            <a href="resume.html">resume</a>
+            //
+            <a href="contact.html">contact</a>
+        </div>
+    </main>
+    <script>
+        const nycFormatter = new Intl.DateTimeFormat('en-US', {
+            hour: '2-digit',
+            minute: '2-digit',
+            second: '2-digit',
+            hour12: true,
+            timeZone: 'America/New_York',
+            timeZoneName: 'short'
+        });
+        function updateTime() {
+            const timeElement = document.getElementById('current-time');
+            timeElement.innerText = nycFormatter.format(new Date());
+        }
+        updateTime()
+        setInterval(updateTime, 1000);
+    </script>
+</body>
+</html>
